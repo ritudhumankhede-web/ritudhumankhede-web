@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# Hi 👋, I'm **Ritu Kailas Dhumankhede**
+# Hi 👋, I'm **Ritu Kailash Dhumankhede**
 
 ### 💻 Computer Engineering Student | Frontend Developer | AI & ML Enthusiast
 

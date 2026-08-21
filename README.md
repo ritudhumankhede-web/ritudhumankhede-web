@@ -75,11 +75,7 @@
 >  A responsive restaurant ordering experience designed to make
 > browsing, ordering, and confirmation simple and user-friendly.
 
-###  Highlights
 
-|  Shopping |  Checkout |  Email |  WhatsApp |
-|:---:|:---:|:---:|:---:|
-| Cart management | Smooth checkout | Order confirmation | Order confirmation |
 
 ###  What I Worked On
 
@@ -130,11 +126,6 @@
 >  A web platform focused on creating a more engaging and accessible
 > mental wellness experience.
 
-###  Highlights
-
-|  Login |  Check-ins |  Community |  AI |
-|:---:|:---:|:---:|:---:|
-| Personal dashboard | Daily tracking | Forum features | Support concepts |
 
 ###  What I Worked On
 
@@ -185,11 +176,6 @@
 >  A personal portfolio designed to showcase my work, technical
 > skills, certifications, and developer journey.
 
-### Highlights
-
-|  UI |  Responsive |  Certifications | Deployment |
-|:---:|:---:|:---:|:---:|
-| Clean interface | Mobile-friendly | Achievements | GitHub Pages |
 
 ###  What I Worked On
 
@@ -217,3 +203,64 @@
 
 <div align="center">
 
+<!-- ===================== GITHUB STATISTICS ====================== -->
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <i>A little look at my coding journey.</i>
+</p>
+
+<br>
+
+<div align="center">
+
+<img
+src="https://github-stats-extended.vercel.app/api?username=ritudhumankhede-web&show_icons=true&theme=tokyonight&hide_border=true"
+alt="GitHub Statistics"
+/>
+
+<img
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=ritudhumankhede-web&layout=compact&theme=tokyonight&hide_border=true"
+alt="Top Languages"
+/>
+
+</div>
+
+<br><br>
+
+
+<!-- ===================== GITHUB STREAK ====================== -->
+
+<h2 align="center">🔥 GitHub Streak</h2>
+
+<div align="center">
+
+<img
+src="https://streak-stats.demolab.com/?user=ritudhumankhede-web&theme=tokyonight&hide_border=true"
+alt="GitHub Streak"
+/>
+
+</div>
+
+<br><br>
+
+
+<!-- ===================== CONTRIBUTION GRAPH ====================== -->
+
+<h2 align="center">📈 Contribution Graph</h2>
+
+<p align="center">
+  <i>Every contribution is a small step forward. 🌱</i>
+</p>
+
+<br>
+
+<div align="center">
+
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=ritudhumankhede-web&theme=tokyo-night&hide_border=true"
+alt="GitHub Contribution Graph"
+/>
+
+</div>

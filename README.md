@@ -33,17 +33,23 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=ritudhumankhede-web&label=Profile%20Views&color=8B5CF6&style=for-the-badge"/>
-
-</div>
-
-
 ---
 
 <!-- ===================== ABOUT ====================== -->
+
+##  **About me**
+
+Hi! I'm **Ritu Dhumankhede**, 
+a Computer Engineering student at **Dr. D. Y. Patil Institute of Technology, Pimpri** and a **Frontend Developer** who enjoys bringing ideas to life through code.
+
+ I love creating clean, responsive, and user-friendly websites and learning something new with every project I build.
+
+ Right now, I'm working on improving my **Data Structures & Algorithms** skills and exploring **Artificial Intelligence and Machine Learning**.
+
+ I'm a big believer in learning by doing — building projects, trying new technologies, making mistakes, and getting better along the way. My goal is to grow into a **Software Engineer specializing in AI**.
 <!-- ===================== PROJECTS ====================== -->
 
-<h2 align="center"> Featured Projects</h2>
+<h1 align="center">  Projects</h1>
 
 <p align="center">
   <i>A few things I've built while learning, experimenting, and solving real problems.</i>

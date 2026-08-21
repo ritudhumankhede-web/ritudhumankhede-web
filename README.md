@@ -94,11 +94,11 @@ a Computer Engineering student at **Dr. D. Y. Patil Institute of Technology, Pim
 <div align="center">
 
 <a href="YOUR_CAFE_RUU_REPOSITORY_URL">
-<img src="https://img.shields.io/badge/💻%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="YOUR_CAFE_RUU_LIVE_URL">
-<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/%20LIVE%20DEMO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </div>
@@ -147,7 +147,7 @@ a Computer Engineering student at **Dr. D. Y. Patil Institute of Technology, Pim
 <img src="https://img.shields.io/badge/%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="YOUR_MINDBLOOM_LIVE_URL">
+<a href="file:///C:/Users/Ritu%20Dhumankhede/AppData/Local/Temp/c86cf28c-a64d-43a7-992d-fd95e35b69af_mindwell.zip.9af/mindwell/public/index.html">
 <img src="https://img.shields.io/badge/%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
@@ -211,7 +211,7 @@ a Computer Engineering student at **Dr. D. Y. Patil Institute of Technology, Pim
 
 <!-- ===================== GITHUB STATISTICS ====================== -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
   <i>A little look at my coding journey.</i>
@@ -238,7 +238,7 @@ alt="Top Languages"
 
 <!-- ===================== GITHUB STREAK ====================== -->
 
-<h2 align="center">🔥 GitHub Streak</h2>
+<h2 align="center"> GitHub Streak</h2>
 
 <div align="center">
 
@@ -254,10 +254,10 @@ alt="GitHub Streak"
 
 <!-- ===================== CONTRIBUTION GRAPH ====================== -->
 
-<h2 align="center">📈 Contribution Graph</h2>
+<h2 align="center">Contribution Graph</h2>
 
 <p align="center">
-  <i>Every contribution is a small step forward. 🌱</i>
+  <i>Every contribution is a small step forward. </i>
 </p>
 
 <br>

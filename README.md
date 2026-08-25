@@ -193,7 +193,7 @@ a Computer Engineering student at **Dr. D. Y. Patil Institute of Technology, Pim
 
 <div align="center">
 
-<a href="YOUR_PORTFOLIO_REPOSITORY_URL">
+<a href="https://github.com/ritudhumankhede-web/PortFolio.git">
 <img src="https://img.shields.io/badge/%20SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
